@@ -10,3 +10,6 @@ Then go to Tweaks → Fonts → Scaling Factor and change the scaling value.
 ## Add brew bin path in PATH 
 `export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"`
 
+## Touchpad driver
+`sudo apt install xserver-xorg-input-synaptics-hwe-18.04`
+
